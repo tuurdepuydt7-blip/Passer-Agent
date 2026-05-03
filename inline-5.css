@@ -1,0 +1,40 @@
+@font-face {
+      font-family: "Open Sans";
+      font-style: normal;
+      font-weight: 400;
+      font-stretch: normal;
+      font-display: swap;
+      src: url(https://assets.quillbot.com/fonts/opensans/open-sans-regular.woff2) format("woff2");
+    }
+@font-face {
+      font-family: "Open Sans";
+      font-style: normal;
+      font-weight: 600;
+      font-stretch: normal;
+      font-display: swap;
+      src: url(https://assets.quillbot.com/fonts/opensans/open-sans-semi-bold.woff2) format("woff2");
+    }
+@font-face {
+      font-family: "Open Sans";
+      font-style: normal;
+      font-weight: 700;
+      font-stretch: normal;
+      font-display: swap;
+      src: url(https://assets.quillbot.com/fonts/opensans/open-sans-bold.woff2) format("woff2");
+    }
+@font-face {
+      font-family: "Quill Sans Display";
+      font-style: normal;
+      font-weight: 600;
+      font-stretch: normal;
+      font-display: swap;
+      src: url(https://assets.quillbot.com/fonts/quillsans/QuillSansDisplay-Bold.woff2) format("woff2");
+    }
+@font-face {
+      font-family: "Plus Jakarta Sans";
+      font-style: normal;
+      font-weight: 600;
+      font-stretch: normal;
+      font-display: swap;
+      src: url(https://assets.quillbot.com/fonts/plusJakartaSans/PlusJakartaSans-SemiBold.woff2) format("woff2");
+    }

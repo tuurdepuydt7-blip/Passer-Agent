@@ -1,0 +1,1 @@
+console.logs = [];console.stderror = console.error.bind(console);console.error = function(){console.logs.push(...Array.from(arguments));console.stderror.apply(console, arguments);}
